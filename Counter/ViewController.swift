@@ -14,6 +14,14 @@ class ViewController: UIViewController {
         // Do any additional setup after loading the view.
     }
 
-
+    var counter: Int = 0
+    
+    @IBOutlet weak var counterText: UILabel!
+    
+    @IBAction func counterButton(_ sender: UIButton) {
+        counter += 1
+        counterText.text = "Значение счётчика: \(counter)"
+    }
 }
+
 
